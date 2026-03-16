@@ -42,6 +42,9 @@ public class HomePagePOM {
         
         @FindBy(xpath="//span[text()='Recruitment']")
         private WebElement recruitmentPage;
+        
+        @FindBy(xpath="//span[text()='Claim']")
+        private WebElement claimLink;
          
          
          
@@ -57,7 +60,12 @@ public class HomePagePOM {
          
          
          
-         public WebElement getRecruitmentPage() {
+         public WebElement getClaimLink() {
+			return claimLink;
+		}
+
+
+		public WebElement getRecruitmentPage() {
 			return recruitmentPage;
 		}
 
